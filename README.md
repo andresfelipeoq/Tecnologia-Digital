@@ -4,6 +4,8 @@
 
 **Sitio web interactivo con 8 unidades: del hardware y los sistemas operativos al mantenimiento, la seguridad y la innovación.**
 
+https://andresfelipeoq.github.io/Tecnolog-a-Digital/
+
 Docente: Ing. Andrés Felipe Osorio Quintero
 
 [Ver el curso en YouTube](https://youtube.com/playlist?list=PLE7q_Iakb5hQ&si=tf7eMSwFOHrBQ6US)
@@ -77,27 +79,8 @@ tecnologia-digital/
 └── README.md      Documentación
 ```
 
-## Uso con Live Server
 
-1. Abre la carpeta del proyecto en Visual Studio Code.
-2. Instala la extensión **Live Server**.
-3. Clic derecho sobre `index.html` y **Open with Live Server**.
 
-## Publicar en GitHub Pages
-
-1. Sube los cuatro archivos a la raíz de un repositorio público.
-2. En **Settings**, **Pages**, elige **Deploy from a branch**, rama `main` y carpeta `/ (root)`.
-3. El sitio quedará en `https://TU_USUARIO.github.io/NOMBRE_DEL_REPOSITORIO/`.
-
-## Editar el contenido
-
-El texto está en el arreglo `DATA` de `script.js`. Cada tema tiene esta forma:
-
-```js
-L("Nombre del tema", "Qué es", "Por qué importa hacia el futuro")
-```
-
----
 
 <div align="center">
 
