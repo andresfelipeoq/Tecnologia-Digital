@@ -4,7 +4,9 @@
 
 **Sitio web interactivo con 8 unidades: del hardware y los sistemas operativos al mantenimiento, la seguridad y la innovación.**
 
-https://andresfelipeoq.github.io/Tecnolog-a-Digital/
+
+
+https://andresfelipeoq.github.io/Tecnologia-Digital/
 
 Docente: Ing. Andrés Felipe Osorio Quintero
 
